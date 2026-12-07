@@ -9,7 +9,7 @@ Business Questions:
 3. How does average recorded profit per loan differ by loan status?
 
 AI Disclosure:
-ChatGPT was used for data cleaning and debugging.
+ChatGPT was used to assist with data cleaning and data analysis.
 """
 from pathlib import Path
 import pandas as pd
@@ -52,6 +52,7 @@ for col in ["loan_amount", "profit"]:
         errors="coerce"
     )
 
+# Keep negative profit values because they represent financial losses.
 # Standardize industry names by removing extra spaces and making capitalization consistent.
 df["industry"] = (
     df["industry"].astype("string").str.strip().str.title()
@@ -267,6 +268,7 @@ plt.axhline(0, linewidth=1)
 plt.title("Average Recorded Profit per Loan by Loan Status")
 plt.xlabel("Loan Status")
 plt.ylabel("Average Profit per Loan (USD)")
+plt.ylim(-65000, 15000)
 
 for i, row in status_summary.iterrows():
     value = row["average_profit"]

@@ -1,8 +1,11 @@
 # ISM2411 Capstone: Small-Business Loan Portfolio Analysis
 
+youtube link
+
+
 ## Project Overview
 
-This project analyzes a fictional dataset of 5,000 small-business loan applications. It examines how credit scores, borrower industries, and loan statuses relate to loan defaults and recorded profit.
+This project analyzes a fictional dataset of 5,000 small-business loans. It examines how credit scores, borrower industries, and loan statuses relate to loan defaults and recorded profit.
 
 ## Business Questions
 
